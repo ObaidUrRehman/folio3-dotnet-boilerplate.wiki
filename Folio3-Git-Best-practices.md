@@ -7,12 +7,19 @@
 * Prefix your personal branches with your name so other people know who it belongs to. (E.g: `/abdullah/develop`, `sunder-pichai/feat/splat-449`)
 
 ## Merge Strategy 💣
-
+* Merge develop as often you can to your branch.
+* Follow this always when merging your branch into mainline: `merge dev into yours ---> merge yours into dev`
 
 ## Commit Authorship 👩‍💻👨‍💻
+* Always set Username & email properly on git client. Always. Don't be a jerk like this:
+
+**`Update blah blah shitty shit fix, will break --- princessOfPersia55254<saad_bad@gmail.com>`**
+
 
 ## Atomic commits 💥
-* Commit early, commit often. You never know when you get hit by a Bus 🚌 or your laptop gets stolen. 👮‍♂️ 
+* Commit early, commit often. You never know when you get hit by a 🚌 or your laptop gets stolen.
+* Doing atomic commits will let you do revert commits easily.
+* Commit each change separately instead of bundling it in one.
 ## Commit Description
 * Write meaningful commit messages.
 * Avoid Long commit messages. Want to add a description? Add a line break after the commit title and description.
