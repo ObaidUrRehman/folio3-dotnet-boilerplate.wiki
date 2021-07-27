@@ -1,6 +1,13 @@
 ## Git Flow 🔀
+* Use [Git Flow](https://datasift.github.io/gitflow/IntroducingGitFlow.html) in your projects.
+* Always make the following branches:
+  * `develop`
+  * `master`
+* If the project is small, you can use [Github Flow](https://guides.github.com/introduction/flow/)
+* Prefix your personal branches with your name so other people know who it belongs to. (E.g: `/abdullah/develop`, `sunder-pichai/feat/splat-449`)
 
 ## Merge Strategy 💣
+
 
 ## Commit Authorship 👩‍💻👨‍💻
 
