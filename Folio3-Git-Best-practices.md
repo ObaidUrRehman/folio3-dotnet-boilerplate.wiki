@@ -36,7 +36,7 @@
 ![](https://raw.githubusercontent.com/ObaidUrRehman/folio3-dotnet-boilerplate/master/doc/git.png)
 
 ## Pull Request 🔃
-* Flow where you have lots people on your team and you want total control on code quality.
+* Follow this where you have lots people on your team and you want total control on code quality.
 * Don't be this guy:
 <img src="https://i.pinimg.com/originals/94/90/41/9490414ada06fd4cabb1ae22d94bf331.png" alt="drawing" width="450" height="450"/>
 
