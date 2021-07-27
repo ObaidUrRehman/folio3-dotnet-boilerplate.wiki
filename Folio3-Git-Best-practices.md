@@ -1,3 +1,4 @@
+Follow these git best practices if you wish to continue in Folio3. 😈
 ## Git Flow 🔀
 * Use [Git Flow](https://datasift.github.io/gitflow/IntroducingGitFlow.html) in your projects.
 * Always make the following branches:
